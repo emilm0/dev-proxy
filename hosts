@@ -1,0 +1,11 @@
+# hostctl profile for dev-proxy. Apply with: just hosts
+# /etc/hosts has no wildcards, so every subdomain must be listed explicitly.
+# Add a new host here, commit, and re-run `just hosts`.
+
+127.0.0.1 community.local
+127.0.0.1 social.local
+127.0.0.1 songbook.local
+127.0.0.1 company-site.local
+
+# dev-proxy's own services
+127.0.0.1 openobserve.local

@@ -1,0 +1,6 @@
+# Dev tools for this project. Install everything with: mise install
+# Docker is not managed here — install Docker Desktop / OrbStack separately.
+[tools]
+just = "latest"
+mkcert = "latest"
+hostctl = "latest"

@@ -1,0 +1,6 @@
+tls:
+  stores:
+    default:
+      defaultCertificate:
+        certFile: /etc/traefik/certs/wildcard.local.crt
+        keyFile: /etc/traefik/certs/wildcard.local.key
